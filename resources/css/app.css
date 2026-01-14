@@ -1,0 +1,66 @@
+@import 'tailwindcss';
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+@source '../**/*.blade.php';
+@source '../**/*.js';
+
+@theme {
+    --font-sans: 'Instrument Sans', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji',
+        'Segoe UI Symbol', 'Noto Color Emoji';
+}
+
+/* Custom Blue Theme Styles */
+@layer components {
+    .btn-primary {
+        @apply bg-blue-600 hover:bg-blue-700 text-white font-medium py-2 px-4 rounded-lg transition-colors duration-200 shadow-md hover:shadow-lg;
+    }
+    
+    .btn-secondary {
+        @apply bg-blue-100 hover:bg-blue-200 text-blue-800 font-medium py-2 px-4 rounded-lg transition-colors duration-200;
+    }
+    
+    .btn-danger {
+        @apply bg-red-600 hover:bg-red-700 text-white font-medium py-2 px-4 rounded-lg transition-colors duration-200;
+    }
+    
+    .folder-card {
+        @apply bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 border border-blue-100 hover:border-blue-300 cursor-pointer overflow-hidden;
+    }
+    
+    .folder-header {
+        @apply bg-gradient-to-r from-blue-500 to-blue-600 p-4 text-white;
+    }
+    
+    .photo-grid {
+        @apply grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4;
+    }
+    
+    .photo-card {
+        @apply bg-white rounded-lg shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden group;
+    }
+    
+    .navbar {
+        @apply bg-gradient-to-r from-blue-600 to-blue-700 text-white shadow-lg;
+    }
+    
+    .sidebar {
+        @apply bg-blue-50 border-r border-blue-200;
+    }
+    
+    .auth-card {
+        @apply bg-white rounded-2xl shadow-xl p-8 max-w-md w-full border border-blue-100;
+    }
+    
+    .input-field {
+        @apply w-full px-4 py-2 border border-blue-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent transition-all duration-200;
+    }
+    
+    .breadcrumb {
+        @apply flex items-center space-x-2 text-sm text-blue-600 mb-6;
+    }
+    
+    .stats-card {
+        @apply bg-gradient-to-r from-blue-500 to-blue-600 text-white rounded-xl p-6 shadow-lg;
+    }
+}
